@@ -1,0 +1,1 @@
+[Computing quantiles of random variables for on-chip matrix generation](https://gist.github.com/grey-area/42735203ac7b0088f17c850550756e9b)
